@@ -1,0 +1,16 @@
+{
+  "name": "task-manager-ds",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Task Manager using Data Structures",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["task", "data-structures", "heap", "bst"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
